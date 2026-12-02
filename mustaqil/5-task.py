@@ -1,0 +1,18 @@
+class Library:
+    def __init__(self, books):
+        self.books = list(books)
+
+    def add_book(self,book_name):
+        self.books.append(book_name)
+
+    def __len__(self):
+        return len(self.books)
+
+    def __str__(self):
+        return f"Kutubxonadagi kitoblar soni: {len(self)}"
+
+lib = Library(["Python Asoslari", "Sun'iy Intellekt"])
+print(len(lib))  # 2
+lib.add_book("Ma'lumotlar bazasi")
+print(len(lib))  # 3
+print(lib)
